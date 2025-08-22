@@ -1,0 +1,150 @@
+* { box-sizing: border-box; }
+:root{
+  --bg: #eeeeee;
+  --paper: #ffffff;
+  --paper-edge: #d7d7d7;
+  --ink: #333333;
+  --muted: #777777;
+  --brand: #8a2d2c;        
+  --brand-hover: #6f2322; 
+  --accent: #c9b09e;      
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.container {
+  width: 900px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--brand);
+  box-shadow: 0 2px 0 rgba(0,0,0,.05);
+}
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 14px 18px;
+}
+.menu a {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: .6px;
+  color: #f2e8e8;
+  padding: 6px 10px;
+  border-radius: 4px;
+  display: inline-block;
+}
+.menu a:hover,
+.menu a:focus {
+  background: var(--brand-hover);
+}
+.menu a.active {
+  background: var(--brand-hover);
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 24px;
+  background: var(--paper);
+  border: 1px solid var(--paper-edge);
+  border-top: none;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+
+.content h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+.subtitle {
+  margin-top: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.content p {
+  text-align: justify;
+}
+
+.sidebar .card {
+  background: #f7f7f7;
+  border: 1px solid var(--paper-edge);
+  padding: 12px;
+}
+.portrait {
+  height: 220px;
+  margin-bottom: 10px;
+}
+
+.facts {
+  margin: 0;
+}
+.facts dt {
+  font-weight: 600;
+  float: left;
+  width: 90px;
+  color: #444;
+}
+.facts dd {
+  margin: 0 0 8px 90px;
+  color: #555;
+}
+
+.similar h2 {
+  font-size: 16px;
+  margin-top: 22px;
+  border-top: 1px solid var(--paper-edge);
+  padding-top: 16px;
+}
+
+.authors {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+figure {
+  margin: 0;
+  text-align: center;
+}
+figcaption {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #666;
+}
+
+.ph-img {
+  width: 100%;
+  height: 90px;
+  background: linear-gradient(135deg, #d5d5d5, #bdbdbd);
+  border: 1px solid #b3b3b3;
+  box-shadow: inset 0 0 0 3px rgba(255,255,255,.35);
+}
+
+img {
+  width: 100%;
+  height: 125px;
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.portrait {
+  height: auto;
+  width: 100%;
+  margin-bottom: 10px;
+}

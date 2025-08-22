@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.wrapper {
+  width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding-bottom: 20px;
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background: #4aa86e;
+}
+
+.menu > li {
+  position: relative;
+}
+
+.menu > li > a {
+  display: block;
+  padding: 12px 30px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu > li:hover > a,
+.menu > li:focus-within > a {
+  background: #368a56;
+}
+
+.submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: none;
+  background: #4aa86e;
+  min-width: 150px;
+}
+
+.submenu li {
+  position: relative;
+}
+
+.submenu li a {
+  display: block;
+  padding: 10px 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.submenu li:hover > a,
+.submenu li:focus-within > a {
+  background: #368a56;
+}
+
+.has-sub:hover > .submenu,
+.has-sub:focus-within > .submenu {
+  display: block;
+}
+
+.submenu.right {
+  top: 0;
+  left: 100%;
+}
+
+.content {
+  padding: 20px;
+  line-height: 1.5;
+}
